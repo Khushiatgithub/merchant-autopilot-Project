@@ -1,0 +1,61 @@
+version: '3.8'
+
+services:
+  database:
+    image: postgres:16-alpine
+    container_name: merchant-db
+    environment:
+      POSTGRES_DB: merchant_autopilot
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgrespassword
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  ai-engine:
+    build:
+      context: ./ai-engine
+    container_name: merchant-ai
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+
+  backend:
+    build:
+      context: ./backend
+    container_name: merchant-backend
+    ports:
+      - "8091:8091"
+    depends_on:
+      database:
+        condition: service_healthy
+      ai-engine:
+        condition: service_started
+    environment:
+      - PORT=8091
+      - DATABASE_URL=jdbc:postgresql://database:5432/merchant_autopilot
+      - DB_USERNAME=postgres
+      - DB_PASSWORD=postgrespassword
+      - AI_ENGINE_URL=http://ai-engine:8000
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: merchant-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    environment:
+      - VITE_API_URL=http://localhost:8091/api
+
+volumes:
+  postgres_data:

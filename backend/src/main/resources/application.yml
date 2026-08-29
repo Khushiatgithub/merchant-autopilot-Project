@@ -1,5 +1,5 @@
 server:
-  port: ${SERVER_PORT:8091}
+  port: ${PORT:${SERVER_PORT:8091}}
 spring:
   datasource:
     url: ${DATABASE_URL:jdbc:h2:mem:merchant_autopilot;MODE=PostgreSQL;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE;DATABASE_TO_LOWER=TRUE}
