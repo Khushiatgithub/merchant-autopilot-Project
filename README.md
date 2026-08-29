@@ -22,6 +22,20 @@
   <img width="1897" height="882" alt="Merchant Autopilot Dashboard" src="https://github.com/user-attachments/assets/3983a490-c13a-4323-9eda-6999f5493205" />
 </p>
 
+<img width="1917" height="902" alt="Screenshot 2026-08-29 193627" src="https://github.com/user-attachments/assets/6a8cfd5c-3c10-48f3-9187-c83637a8d086" />
+
+<img width="1917" height="896" alt="Screenshot 2026-08-29 193642" src="https://github.com/user-attachments/assets/efede492-b5d5-49b5-895a-bf89fd98e6b5" />
+
+<img width="1512" height="531" alt="Screenshot 2026-08-29 193654" src="https://github.com/user-attachments/assets/5b0d5f9c-6f8a-47bc-91cc-cdc9f7851f50" />
+
+<img width="1917" height="807" alt="Screenshot 2026-08-29 193703" src="https://github.com/user-attachments/assets/2585467b-428a-4777-bec7-e162d51da4b5" />
+
+<img width="1917" height="887" alt="Screenshot 2026-08-29 193715" src="https://github.com/user-attachments/assets/4b1aa7d6-aa76-43a4-a889-47a2861148c4" />
+
+<img width="1917" height="866" alt="Screenshot 2026-08-29 193727" src="https://github.com/user-attachments/assets/ba436596-1ae6-42c0-a0ca-c91d35f72e84" />
+
+<img width="1917" height="890" alt="Screenshot 2026-08-29 193738" src="https://github.com/user-attachments/assets/e2001d06-87d6-48ba-8658-6370df17e213" />
+
 ---
 
 ## 🌟 Key Features
